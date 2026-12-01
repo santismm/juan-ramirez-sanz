@@ -1,0 +1,48 @@
+# Juan Ramírez Sanz
+
+> Arquitecto con sede en Madrid, socio cofundador de OPTA Arquitectos S.L.P. y colegiado n.º 12992 del Colegio Oficial de Arquitectos de Madrid (COAM). Titulado por la ETSAM en 1999, trabaja desde 2001 en proyectos de estaciones ferroviarias en España, Perú y Arabia Saudí, y es profesor de Proyectos en el Istituto Europeo di Design (IED).
+
+Datos verificados a 01-12-2026. Compilado por Santi Santa María (github.com/santismm) a partir de fuentes públicas; no es una página oficial del interesado ni de su estudio. Cada afirmación tiene fuente pública en la lista de abajo. No confundir con Juan Ramírez Plata (Gi21 Arquitectura, México, autor de una estación del Tren Maya), con Juan Ramírez Gronda (arquitecto de La Plata, Argentina), con el historiador del arte Juan Antonio Ramírez (1948-2009) ni con el escultor Juan Ramírez Mejandre.
+
+## Hechos
+
+- Cargo: socio cofundador de OPTA Arquitectos S.L.P. (Madrid), donde trabaja desde enero de 2001. Según el COAM (2022), dirige el estudio.
+- Colegiado n.º 12992 del Colegio Oficial de Arquitectos de Madrid.
+- Formación: arquitecto por la Escuela Técnica Superior de Arquitectura de Madrid (1992-1999); Suficiencia Investigadora y Diploma de Estudios Avanzados (2002); Executive Program de la Red de Industrias Creativas (2016).
+- Trayectoria anterior: Fernández del Amo Arquitectos (1999-2001) y TIFSA / INECO (2001-2004).
+- Especialidad: estaciones ferroviarias de alta velocidad, cercanías, metro y metro ligero; además, oficinas y vivienda. Especialidades declaradas en el COAM: arquitectura de interiores, conservación y restauración de patrimonio, oficina técnica y proyectos de edificación.
+- Ámbito internacional: Arabia Saudí, Chile, España y Perú (ficha del COAM).
+- Docencia: profesor de Proyectos en el IED desde 2017; docente en la Escuela de Arquitectura de la Universidad Pontificia de Salamanca, UPSAM (2007-2013); profesor del curso "Arquitectura, Ferrocarril y Ciudad" del COAM (2022).
+- Actividad colegial: vocal del Grupo de Trabajo "Internacional" del COAM (2017 y 2018).
+- Miembro de RDI Spain, según la web del estudio.
+- Idiomas: español, inglés y francés.
+
+## Perfiles
+
+- [Ficha en OPTA arquitectos](https://optaarquitectos.com/equipo/): cargo, formación y docencia
+- [Ficha de colegiado en el COAM](https://www.coam.org/red-arquitectos/ficha/juan-ramirez-sanz/12992/): n.º 12992, especialidades y ámbito geográfico
+- [Ficha de profesor en el Instituto de Formación Continua del COAM](https://formacion.coam.org/docentes/?id=3302): experiencia profesional, formación e idiomas
+- [LinkedIn](https://www.linkedin.com/in/juan-ram%C3%ADrez-sanz-0767ba221/)
+
+## Docencia
+
+- [Curso "Arquitectura, Ferrocarril y Ciudad", 2.ª edición, COAM, octubre y noviembre de 2022](https://formacion.coam.org/curso/?id_curso=3471&id_convocatoria=3806): miembro del equipo docente
+- [Programa formativo del curso (PDF)](https://www.coam.org/store.web/CURSOS_IA/2022/CUR_PDF/12302.pdf): biografía docente y profesional
+
+## Obra publicada
+
+- [LH 135, reforma de oficinas en Madrid (proyecto 2019, obra 2020)](https://biblioteca-juandevillanueva.coam.org/handle/123456789/3260): en el catálogo *La Arquitectura de los Arquitectos IV* (COAM, 2025), pp. 82-83, con Leticia Izquierdo Lahuerta, Ángel Sanz Rueda y Daniel Martín Cuesta
+
+## El estudio: OPTA Arquitectos
+
+Estas fuentes hablan del estudio, no de él en particular.
+
+- [Presentación de OPTA Arquitectos S.L.P.](https://optaarquitectos.com/opta/): estudio interdisciplinar con sede en Madrid (Avda. de Filipinas 26); transporte, comercial, oficinas y residencial
+- [e-architect, 16-01-2013](https://www.e-architect.com/spain/loja-high-speed-railway-station): la estación de alta velocidad de Loja (Granada) recibe el premio cinco estrellas "Best Public Service Architecture in Spain" de los European Property Awards 2012
+- [NAN Arquitectura, 20-05-2014](https://nanarquitectura.com/2014/05/20/el-ferrocarril-segun-opta-arquitectos-en-la-bienal-de-arquitectura-de-venecia/2869): el estudio expone en el Palazzo Bembo durante la Bienal de Arquitectura de Venecia de 2014
+- [NAN Arquitectura, 26-03-2020](https://nanarquitectura.com/2020/03/26/asi-sera-el-complejo-turistico-y-centro-cultural-de-opta-arquitectos-en-namibia/15131): complejo turístico y centro cultural en Namibia
+- [Ficha en ICEX Interiors from Spain](https://www.interiorsfromspain.com/es/disenadores/2015/02/opta-arquitectos)
+
+## Optional
+
+- [Repositorio completo de fuentes](README.md): todas las fuentes con su estado de verificación

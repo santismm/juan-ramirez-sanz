@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://optaarquitectos.com/equipo/#juan-ramirez-sanz",
+  "name": "Juan Ramírez Sanz",
+  "alternateName": ["Juan Ramirez Sanz", "Juan Ramírez"],
+  "givenName": "Juan",
+  "familyName": "Ramírez Sanz",
+  "jobTitle": "Socio cofundador",
+  "description": "Arquitecto con sede en Madrid, socio cofundador de OPTA Arquitectos S.L.P. y colegiado n.º 12992 del Colegio Oficial de Arquitectos de Madrid. Trabaja desde 2001 en proyectos de estaciones ferroviarias y es profesor de Proyectos en el Istituto Europeo di Design.",
+  "url": "https://optaarquitectos.com/equipo/",
+  "hasOccupation": { "@type": "Occupation", "name": "Arquitecto", "sameAs": "https://www.wikidata.org/wiki/Q42973" },
+  "worksFor": {
+    "@type": "ProfessionalService",
+    "@id": "https://optaarquitectos.com/#organization",
+    "name": "OPTA Arquitectos",
+    "sameAs": "https://www.wikidata.org/wiki/Q142353281",
+    "legalName": "OPTA ARQUITECTOS, S.L.P.",
+    "url": "https://optaarquitectos.com/",
+    "address": { "@type": "PostalAddress", "streetAddress": "Avenida de Filipinas 26, 2.ª planta", "postalCode": "28003", "addressLocality": "Madrid", "addressCountry": "ES" }
+  },
+  "workLocation": { "@type": "Place", "name": "Madrid, España" },
+  "knowsLanguage": ["es", "en", "fr"],
+  "knowsAbout": [
+    "Arquitectura",
+    "Estaciones ferroviarias",
+    "Arquitectura de transporte",
+    "Edificios de oficinas",
+    "Vivienda",
+    "Arquitectura de interiores",
+    "Conservación y restauración de patrimonio"
+  ],
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "Escuela Técnica Superior de Arquitectura de Madrid", "sameAs": "https://www.wikidata.org/wiki/Q860076" }
+  ],
+  "memberOf": [
+    { "@type": "Organization", "name": "Colegio Oficial de Arquitectos de Madrid", "sameAs": "https://www.wikidata.org/wiki/Q5777096" },
+    { "@type": "Organization", "name": "RDI Spain" }
+  ],
+  "identifier": { "@type": "PropertyValue", "propertyID": "Número de colegiado COAM", "value": "12992" },
+  "affiliation": [
+    { "@type": "EducationalOrganization", "name": "Istituto Europeo di Design", "sameAs": "https://www.wikidata.org/wiki/Q2534589" }
+  ],
+  "sameAs": [
+    "https://www.wikidata.org/wiki/Q142353282",
+    "https://www.coam.org/red-arquitectos/ficha/juan-ramirez-sanz/12992/",
+    "https://formacion.coam.org/docentes/?id=3302",
+    "https://www.linkedin.com/in/juan-ram%C3%ADrez-sanz-0767ba221/"
+  ],
+  "subjectOf": [
+    { "@type": "Course", "name": "Arquitectura, Ferrocarril y Ciudad (2.ª edición)", "provider": { "@type": "Organization", "name": "Instituto de Formación Continua del COAM" }, "description": "Curso de 25 horas, octubre y noviembre de 2022, en cuyo equipo docente figura.", "url": "https://formacion.coam.org/curso/?id_curso=3471&id_convocatoria=3806" }
+  ],
+  "@reverse": {
+    "author": [
+      {
+        "@type": "CreativeWork",
+        "name": "LH 135",
+        "description": "Reforma interior de una planta de oficinas en Madrid (proyecto 2019, construcción 2020). OPTA Arquitectos: Leticia Izquierdo Lahuerta, Juan Ramírez Sanz, Ángel Sanz Rueda y Daniel Martín Cuesta.",
+        "isPartOf": { "@type": "Book", "name": "La Arquitectura de los Arquitectos IV", "publisher": "Colegio Oficial de Arquitectos de Madrid", "datePublished": "2025", "url": "https://biblioteca-juandevillanueva.coam.org/handle/123456789/3260" },
+        "pagination": "82-83",
+        "url": "https://optaarquitectos.com/oficinas-lh135/"
+      }
+    ]
+  }
+}
