@@ -16,3 +16,12 @@ Entidades relacionadas:
 | [Q42973](https://www.wikidata.org/wiki/Q42973) | arquitecto | Ocupación |
 
 Ficha de colegiado en el COAM: [n.º 12992](https://www.coam.org/red-arquitectos/ficha/juan-ramirez-sanz/12992/).
+
+## OPTA Arquitectos (Q142353281), ampliado el 02-12-2026
+
+| Propiedad | Valor | Fuente |
+|---|---|---|
+| forma jurídica (P1454) | Sociedad Limitada Profesional (Q129262955) | <https://www.coam.org/es/red-arquitectos/ficha/juan-ramirez-sanz/12992> |
+| sector (P452) | arquitectura (Q12271) | <https://optaarquitectos.com/> |
+| descrito en la URL (P973) | <https://architizer.com/firms/opta-arquitectos-slp/> | — |
+| descrito en la URL (P973) | <https://www.protenders.com/companies/opta-arquitectos-s-l-p> | — |
