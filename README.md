@@ -6,7 +6,7 @@ Fuentes públicas que citan a **Juan Ramírez Sanz**, arquitecto, socio cofundad
 - LinkedIn: <https://www.linkedin.com/in/juan-ram%C3%ADrez-sanz-0767ba221/>
 - Compilado por Santi Santa María (github.com/santismm) a partir de fuentes públicas; no es una página oficial del interesado ni de su estudio
 - Versión tabular de este índice: [fuentes.csv](fuentes.csv)
-- Recuento: 26 fuentes. 11 lo nombran (9 verificadas, 1 localizada sin abrir, 1 enlace roto) y 15 tratan solo del estudio (14 abiertas, 1 sin abrir)
+- Recuento: 26 fuentes. 11 lo nombran (9 verificadas, 1 localizada sin abrir, 1 enlace roto) y 15 tratan solo del estudio (15 abiertas)
 
 ## Archivos
 
@@ -91,4 +91,4 @@ Sirven para describir a OPTA Arquitectos. Ninguna menciona a Juan Ramírez Sanz,
 | 🏢 | [NAN Arquitectura — reforma de oficina](https://nanarquitectura.com/2020/09/21/opta-arquitectos-firma-esta-reforma-de-oficina-con-criterios-de-maxima-flexibilidad-y-funcionalidad/16722) | 21-09-2020 | Obra del estudio |
 | 🏢 | [Fhecor — ficha "Mataró train station" (PDF)](https://www.ogup.cl/img/proyectos/file/000000009000/Estaci%C3%B3n%20Matar%C3%B3_9661.pdf) | 2023 | ADIF; proyecto de licitación; "Architect: Opta arquitectos" |
 | ✅ | [Architizer — OPTA ARQUITECTOS SLP](https://architizer.com/firms/opta-arquitectos-slp/) | s. f. | 403 a la lectura automática |
-| 🔎 | [TED — anuncio 450746-2022](https://ted.europa.eu/es/notice/450746-2022/pdf) | 17-08-2022 | Según el extracto: remontes al casco histórico de Cuenca, adjudicados a TPF Getinsa Euroestudios - OPTA Arquitectos |
+| 🏢 | [TED — anuncio 450746-2022](https://ted.europa.eu/es/notice/-/detail/450746-2022) | 17-08-2022 | Proyecto y dirección de obra de la conexión accesible al casco histórico de Cuenca con escaleras mecánicas, adjudicados a TPF Getinsa Euroestudios - OPTA Arquitectos (contrato del 10-08-2022) |
